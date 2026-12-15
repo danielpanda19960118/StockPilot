@@ -30,7 +30,7 @@
   "name": "stockpilot-mcp-server",
   "repository": {
     "type": "git",
-    "url": "https://github.com/danielpanda19960118/stockpilot-mcp.git"
+    "url": "https://github.com/danielpanda19960118/StockPilot.git"
   },
   "scripts": {
     "start": "node index.js",
